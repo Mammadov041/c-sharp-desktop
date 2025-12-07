@@ -1,0 +1,11 @@
+Properties Hisessini aradirin
+
+Event-eri gezin
+
+Radiobutton
+CheckButton
+Lable
+Button
+Combobox
+
+TextBox

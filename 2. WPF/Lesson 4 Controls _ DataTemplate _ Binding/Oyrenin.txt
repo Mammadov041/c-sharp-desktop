@@ -1,0 +1,1 @@
+Lesson 5 Resources _ Binding _ INotifyPropertyChanged _ Dependency Property _ ObservableCollection

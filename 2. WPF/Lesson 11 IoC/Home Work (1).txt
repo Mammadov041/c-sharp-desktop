@@ -1,0 +1,6 @@
+IoC  Container  arasdirmaq. Ne olduqunu Oyrenmek.
+Singleton
+Scoped
+Trasient
+
+Vesiyalarini arasdirmaq.

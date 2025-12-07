@@ -1,0 +1,124 @@
+*** Component ***
+
+Background: Arka plan rengini veya fırçasını belirlemek için kullanılır.
+Foreground: Ön plan rengini veya fırçasını belirlemek için kullanılır.
+FontSize: Yazı tipi boyutunu belirlemek için kullanılır.
+FontWeight: Yazı tipi kalınlığını belirlemek için kullanılır.
+FontStyle: Yazı tipi stilini belirlemek için kullanılır (italik, kalın, vb.).
+Width: Bir nesnenin genişliğini belirlemek için kullanılır.
+Height: Bir nesnenin yüksekliğini belirlemek için kullanılır.
+Margin: Nesnenin kenar boşluğunu belirlemek için kullanılır.
+Padding: Nesnenin iç kenar boşluğunu belirlemek için kullanılır.
+HorizontalAlignment: Yatay hizalamayı belirlemek için kullanılır.
+VerticalAlignment: Dikey hizalamayı belirlemek için kullanılır.
+Visibility: Bir nesnenin görünürlüğünü belirlemek için kullanılır (görünür, gizli veya görünmez).
+Opacity: Bir nesnenin saydamlığını belirlemek için kullanılır.
+IsEnabled: Bir nesnenin etkin veya etkisiz olmasını belirlemek için kullanılır.
+IsReadOnly: Bir nesnenin salt okunur olup olmadığını belirlemek için kullanılır.
+IsEditable: Bir nesnenin düzenlenebilir olup olmadığını belirlemek için kullanılır.
+IsChecked: Bir onay kutusu veya radyo düğmesi gibi bir nesnenin işaretli olup olmadığını belirlemek için kullanılır.
+IsSelected: Bir listedeki bir öğenin seçili olup olmadığını belirlemek için kullanılır.
+Command: Bir nesneyle ilişkilendirilmiş komutu belirlemek için kullanılır.
+CommandParameter: Komutun parametresini belirlemek için kullanılır.
+ToolTip: Bir nesne için açıklama metnini belirlemek için kullanılır.
+Content: Bir nesnenin içeriğini belirlemek için kullanılır.
+BackgroundImage: Bir arka plan resmi belirlemek için kullanılır.
+BorderBrush: Bir nesnenin kenarlık fırçasını belirlemek için kullanılır.
+BorderThickness: Bir nesnenin kenarlık kalınlığını belir
+Background: Arka plan rengini veya fırçasını belirlemek için kullanılır.
+Foreground: Ön plan rengini veya fırçasını belirlemek için kullanılır.
+FontSize: Yazı tipi boyutunu belirlemek için kullanılır.
+FontWeight: Yazı tipi kalınlığını belirlemek için kullanılır.
+FontStyle: Yazı tipi stilini belirlemek için kullanılır (italik, kalın, vb.).
+Width: Bir nesnenin genişliğini belirlemek için kullanılır.
+Height: Bir nesnenin yüksekliğini belirlemek için kullanılır.
+Margin: Nesnenin kenar boşluğunu belirlemek için kullanılır.
+Padding: Nesnenin iç kenar boşluğunu belirlemek için kullanılır.
+HorizontalAlignment: Yatay hizalamayı belirlemek için kullanılır.
+VerticalAlignment: Dikey hizalamayı belirlemek için kullanılır.
+Visibility: Bir nesnenin görünürlüğünü belirlemek için kullanılır (görünür, gizli veya görünmez).
+Opacity: Bir nesnenin saydamlığını belirlemek için kullanılır.
+IsEnabled: Bir nesnenin etkin veya etkisiz olmasını belirlemek için kullanılır.
+IsReadOnly: Bir nesnenin salt okunur olup olmadığını belirlemek için kullanılır.
+IsEditable: Bir nesnenin düzenlenebilir olup olmadığını belirlemek için kullanılır.
+IsChecked: Bir onay kutusu veya radyo düğmesi gibi bir nesnenin işaretli olup olmadığını belirlemek için kullanılır.
+IsSelected: Bir listedeki bir öğenin seçili olup olmadığını belirlemek için kullanılır.
+Command: Bir nesneyle ilişkilendirilmiş komutu belirlemek için kullanılır.
+CommandParameter: Komutun parametresini belirlemek için kullanılır.
+ToolTip: Bir nesne için açıklama metnini belirlemek için kullanılır.
+Content: Bir nesnenin içeriğini belirlemek için kullanılır.
+BackgroundImage: Bir arka plan resmi belirlemek için kullanılır.
+BorderBrush: Bir nesnenin kenarlık fırçasını belirlemek için kullanılır.
+BorderThickness: Bir nesnenin kenarlık kalınlığını belir
+Background: Arka plan rengini veya fırçasını belirlemek için kullanılır.
+Foreground: Ön plan rengini veya fırçasını belirlemek için kullanılır.
+FontSize: Yazı tipi boyutunu belirlemek için kullanılır.
+FontWeight: Yazı tipi kalınlığını belirlemek için kullanılır.
+FontStyle: Yazı tipi stilini belirlemek için kullanılır (italik, kalın, vb.).
+Width: Bir nesnenin genişliğini belirlemek için kullanılır.
+Height: Bir nesnenin yüksekliğini belirlemek için kullanılır.
+Margin: Nesnenin kenar boşluğunu belirlemek için kullanılır.
+Padding: Nesnenin iç kenar boşluğunu belirlemek için kullanılır.
+HorizontalAlignment: Yatay hizalamayı belirlemek için kullanılır.
+VerticalAlignment: Dikey hizalamayı belirlemek için kullanılır.
+Visibility: Bir nesnenin görünürlüğünü belirlemek için kullanılır (görünür, gizli veya görünmez).
+Opacity: Bir nesnenin saydamlığını belirlemek için kullanılır.
+IsEnabled: Bir nesnenin etkin veya etkisiz olmasını belirlemek için kullanılır.
+IsReadOnly: Bir nesnenin salt okunur olup olmadığını belirlemek için kullanılır.
+IsEditable: Bir nesnenin düzenlenebilir olup olmadığını belirlemek için kullanılır.
+IsChecked: Bir onay kutusu veya radyo düğmesi gibi bir nesnenin işaretli olup olmadığını belirlemek için kullanılır.
+IsSelected: Bir listedeki bir öğenin seçili olup olmadığını belirlemek için kullanılır.
+Command: Bir nesneyle ilişkilendirilmiş komutu belirlemek için kullanılır.
+CommandParameter: Komutun parametresini belirlemek için kullanılır.
+ToolTip: Bir nesne için açıklama metnini belirlemek için kullanılır.
+Content: Bir nesnenin içeriğini belirlemek için kullanılır.
+BackgroundImage: Bir arka plan resmi belirlemek için kullanılır.
+BorderBrush: Bir nesnenin kenarlık fırçasını belirlemek için kullanılır.
+BorderThickness: Bir nesnenin kenarlık kalınlığını belir
+Canvas: Öğeleri mutlak pozisyonlarda yerleştirmek ve özgürce düzenlemek için kullanılır.
+UniformGrid: Öğeleri eşit boyutlu hücrelere sahip bir ızgarada düzenlemek için kullanılır.
+GridSplitter: Bir Grid üzerinde bölmeler oluşturarak kullanıcının kontrol ettiği ayarlamalar yapmasına izin vermek için kullanılır.
+TabControl: İçerik arasında sekme tabanlı bir gezinme sağlamak için kullanılır.
+ListBox: Bir liste veya koleksiyonu görüntülemek ve seçim yapmak için kullanılır.
+ComboBox: Bir listeden seçim yapmak için kullanılır.
+TextBox: Metin girişi yapmak için kullanılır.
+PasswordBox: Parola girişi yapmak için kullanılır (girilen karakterler gizlenir).
+DatePicker: Tarih seçimi yapmak için kullanılır.
+Slider: Bir değeri sürgü aracılığıyla seçmek veya ayarlamak için kullanılır.
+ProgressBar: İlerleme durumunu görselleştirmek için kullanılır.
+RadioButton: Bir seçenekten yalnızca birini seçmek için kullanılır.
+CheckBox: Bir veya daha fazla seçeneği işaretlemek veya işaretini kaldırmak için kullanılır.
+Image: Bir resmi görüntülemek için kullanılır.
+MediaElement: Ses veya video dosyalarını oynatmak için kullanılır.
+WebBrowser: Bir web sayfasını görüntülemek için kullanılır.
+Expander: İçeriği genişletilebilir veya daraltılabilir bir bölme olarak görüntülemek için kullanılır.
+TreeView: Bir ağaç yapısını gösteren ve gezinmeyi sağlayan bir kontrol için kullanılır.
+Menu: Bir menü şablonunu temsil etmek için kullanılır.
+ContextMenu: Bir öğe üzerinde sağ tıklama menüsünü görüntülemek için kullanılır.
+ToolBar: Araç çubuğunu temsil etmek için kullanılır.
+StatusBar: Durum çubuğunu temsil etmek için kullanılır.
+ScrollBar: Bir içeriği kaydırmak için kullanılır.
+Popup: Geçici olarak görüntülenen bir pencere veya iletişim kutusu oluşturmak için kullanılır.
+Grid.RowDefinitions: Bir Grid içindeki satırların tanımlanması için kullanılır.
+Grid.ColumnDefinitions: Bir Grid içindeki sütunların tanımlanması için kullanılır.
+Adorner: Bir nesnenin üzerine ek özellikler eklemek veya görsel değişiklikler yapmak için kullanılır.
+
+Animation: Bir nesnenin belirli bir süre içinde görsel değişiklikler yapmasını sağlamak için kullanılır (örneğin, kaydırma, döndürme, büyütme/küçültme). Animasyonlar, kullanıcı arayüzünü canlandırmak, geçiş efektleri oluşturmak veya etkileşimli bir deneyim sağlamak için yaygın olarak kullanılır. WPF'de çeşitli animasyon türleri mevcuttur, örneğin:
+DoubleAnimation: Bir sayısal değeri (örneğin, genişlik, yükseklik, opaklık) belirli bir süre içinde animasyonlu olarak değiştirir.
+ColorAnimation: Bir renk değerini belirli bir süre içinde animasyonlu olarak değiştirir.
+ThicknessAnimation: Bir kenar boşluğu değerini belirli bir süre içinde animasyonlu olarak değiştirir.
+PointAnimation: Bir konum değerini (x ve y koordinatları) belirli bir süre içinde animasyonlu olarak değiştirir.
+Storyboard: Birden çok animasyonu senkronize etmek ve kontrol etmek için kullanılır. Örneğin, bir düğmeye tıklandığında bir dizi animasyonun oynatılması gibi.
+Bu animasyon özellikleri, WPF uygulamalarında dinamik ve etkileyici kullanıcı deneyimleri oluşturmak için kullanılır. Animasyonlar, görsel geçişler, kullanıcı etkileşimleri ve kullanıcı arayüzü öğeleri arasındaki durum değişiklikleri gibi birçok senaryoda yararlı olabilir.
+
+
+
+
+
+
+
+
+
+
+
+
